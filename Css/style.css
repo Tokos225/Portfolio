@@ -1197,3 +1197,14 @@ body {
         max-width: 95%;
     }
 }
+
+.avatar-img {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center top;
+    border: 2px solid var(--accent);
+    display: block;
+    margin: 0 auto;
+}
