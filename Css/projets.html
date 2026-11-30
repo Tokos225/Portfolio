@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets & Réalisations — Brou Tokou Serge Toussaint</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="brand">Brou T. <span>Serge</span></a>
+            <button class="menu-btn" id="menu-btn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="certificats.html">Certificats</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projets.html" class="active">Projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-head">
+            <div class="container">
+                <p class="tag-line">Architecture structurée • Django, Robotique & Photoshop</p>
+                <h1>Projets et réalisations</h1>
+                <p>Mes travaux répartis par domaine : développement web avec Django et bases de données, robotique Arduino, et créations graphiques sous Photoshop.</p>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="container">
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">Tout afficher</button>
+                    <button class="filter-btn" data-filter="django">Django & Web</button>
+                    <button class="filter-btn" data-filter="robotique">Robotique & Arduino</button>
+                    <button class="filter-btn" data-filter="photoshop">Photoshop</button>
+                </div>
+
+                <!-- 1. DJANGO & DÉVELOPPEMENT WEB -->
+                <div class="category-block" data-section-cat="django">
+                    <h2 class="section-title" style="margin-top: 12px;">Développement Web — Django, SQL & Merise</h2>
+                    <div class="scroll-showcase-wrap" data-section="django">
+                        <div class="scroll-controls">
+                            <button type="button" class="scroll-nav-btn" data-dir="prev" aria-label="Défiler vers la gauche">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button type="button" class="scroll-nav-btn" data-dir="next" aria-label="Défiler vers la droite">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+
+                        <div class="cards-grid scroll-track">
+                            <article class="card project-card" data-category="django">
+                                <div class="project-media">
+                                    <img src="./usine-dashboard.png" alt="Tableau de bord Gestion Usine Django">
+                                </div>
+                                <span class="card-label">Django • ERP Industriel</span>
+                                <h3>Gestion Usine — Tableau de Bord</h3>
+                                <p>Vue globale de supervision (ateliers, personnel, production, stocks, achats, incidents et maintenance).</p>
+                                <div class="chips"><span>Django</span><span>Tableau de bord</span><span>KPI</span></div>
+                            </article>
+
+                            <article class="card project-card" data-category="django">
+                                <div class="project-media">
+                                    <img src="./usine-atelier.png" alt="Gestion des ateliers Gestion Usine">
+                                </div>
+                                <span class="card-label">Django • Ateliers</span>
+                                <h3>Gestion des Ateliers</h3>
+                                <p>Ajout, recherche, modification et suppression des ateliers avec suivi de leur statut actif.</p>
+                                <div class="chips"><span>CRUD</span><span>Ateliers</span><span>Recherche</span></div>
+                            </article>
+
+                            <article class="card project-card" data-category="django">
+                                <div class="project-media">
+                                    <img src="./usine-personnel.png" alt="Gestion du personnel Gestion Usine">
+                                </div>
+                                <span class="card-label">Django • Ressources Humaines</span>
+                                <h3>Gestion du Personnel</h3>
+                                <p>Enregistrement des matricules, postes et affectations par atelier avec filtrage rapide.</p>
+                                <div class="chips"><span>Personnel</span><span>Affectation</span><span>CRUD</span></div>
+                            </article>
+
+                            <article class="card project-card" data-category="django">
+                                <div class="project-media">
+                                    <img src="./usine-production.png" alt="Gestion de la production Gestion Usine">
+                                </div>
+                                <span class="card-label">Django • Ordres de Production</span>
+                                <h3>Suivi de Production & Lots</h3>
+                                <p>Création d'ordres de production, références de lots, quantités prévues et suivi d'état.</p>
+                                <div class="chips"><span>Lots</span><span>Quantités</span><span>Suivi</span></div>
+                            </article>
+
+                            <article class="card project-card" data-category="django">
+                                <div class="project-media">
+                                    <img src="./usine-login.png" alt="Connexion sécurisée Gestion Usine">
+                                </div>
+                                <span class="card-label">Merise • Modélisation & BDD</span>
+                                <h3>Authentification & Modèle Merise</h3>
+                                <p>Accès sécurisé à la plateforme structuré autour d'une modélisation Merise et base relationnelle.</p>
+                                <div class="chips"><span>Merise</span><span>Auth</span><span>SQL</span></div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. ROBOTIQUE & ÉLECTRONIQUE -->
+                <div class="category-block" data-section-cat="robotique">
+                    <h2 class="section-title">Robotique & Électronique — Bras Robotique, 3D & MIT App Inventor</h2>
+                    <div class="cards-grid" style="margin-bottom: 44px;">
+                        <article class="card project-card" data-category="robotique">
+                            <div class="project-media">
+                                <video controls preload="metadata" style="width: 100%; height: 100%; object-fit: cover;">
+                                    <source src="./robot-video-1.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <span class="card-label">Vidéo • Démonstration du Bras Robotique</span>
+                            <h3>Bras Robotique Piloté par MIT App Inventor</h3>
+                            <p>
+                                Réalisation d'un bras robotique capable de saisir un objet à un point A et de le déposer à un point B :
+                                modélisation 3D sur ordinateur (boîtier, bras, pince), impression 3D des pièces, commande via
+                                <strong>MIT App Inventor</strong>, puis montage, câblage et codage.
+                            </p>
+                            <div class="chips"><span>Modélisation 3D</span><span>Impression 3D</span><span>MIT App Inventor</span><span>Arduino / C</span></div>
+                        </article>
+
+                        <article class="card project-card" data-category="robotique">
+                            <div class="project-media">
+                                <video controls preload="metadata" style="width: 100%; height: 100%; object-fit: cover;">
+                                    <source src="./robot-video-2.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <span class="card-label">Vidéo • Séquence & Prise d'Objet</span>
+                            <h3>Tests de Mouvement & Déplacement (Point A → Point B)</h3>
+                            <p>
+                                Séquence de test montrant la commande des moteurs et de la pince pour attraper l'objet et le
+                                déposer à destination après l'assemblage et le codage.
+                            </p>
+                            <div class="chips"><span>28BYJ-48</span><span>Servomoteur</span><span>Commande</span><span>C / C++</span></div>
+                        </article>
+
+                        <article class="card project-card" data-category="robotique">
+                            <div class="project-media">
+                                <img src="./arduino.jpeg" alt="Montage électronique et carte Arduino">
+                            </div>
+                            <span class="card-label">Électronique & Câblage</span>
+                            <h3>Montage Circuit, Capteurs & Actionneurs</h3>
+                            <p>
+                                Câblage des composants électroniques, pilotage du moteur pas à pas et des servomoteurs et
+                                validation de la logique matérielle sur plaque d'essai.
+                            </p>
+                            <div class="chips"><span>Arduino</span><span>Breadboard</span><span>Actionneurs</span><span>Tests</span></div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- 3. RÉALISATIONS PHOTOSHOP (EFFET SPLIT & SLIDE) -->
+                <div class="category-block" data-section-cat="photoshop">
+                    <h2 class="section-title">Créations Graphiques — Adobe Photoshop</h2>
+                    <div class="ps-cards-container">
+                        <div class="ps-card project-card" data-category="photoshop">
+                            <div class="ps-img" style="background-image: url('./Vente-1 copie.jpg');"></div>
+                            <div class="ps-img" style="background-image: url('./Vente-1 copie.jpg');"></div>
+                            <div class="ps-content">
+                                <div class="ps-heading">Kaam Sparkle</div>
+                                <p class="ps-para">Bracelets et accessoires : grille de présentation, mise en avant du prix et coordonnées.</p>
+                                <a href="contact.html" class="ps-btn">Commander</a>
+                            </div>
+                        </div>
+
+                        <div class="ps-card project-card" data-category="photoshop">
+                            <div class="ps-img" style="background-image: url('./vert-1 copie.jpg');"></div>
+                            <div class="ps-img" style="background-image: url('./vert-1 copie.jpg');"></div>
+                            <div class="ps-content">
+                                <div class="ps-heading">Box Prestige</div>
+                                <p class="ps-para">Koriba Boutique : détail du coffret bébé sur fond vert naturel assorti.</p>
+                                <a href="contact.html" class="ps-btn">Commander</a>
+                            </div>
+                        </div>
+
+                        <div class="ps-card project-card" data-category="photoshop">
+                            <div class="ps-img" style="background-image: url('./bebe-2-Récupéré copie.jpg');"></div>
+                            <div class="ps-img" style="background-image: url('./bebe-2-Récupéré copie.jpg');"></div>
+                            <div class="ps-content">
+                                <div class="ps-heading">Box Confort</div>
+                                <p class="ps-para">Coffret naissance en ton bleu doux avec liste des articles, tarif et contact.</p>
+                                <a href="contact.html" class="ps-btn">Commander</a>
+                            </div>
+                        </div>
+
+                        <div class="ps-card project-card" data-category="photoshop">
+                            <div class="ps-img" style="background-image: url('./bebe-1 copie.jpg');"></div>
+                            <div class="ps-img" style="background-image: url('./bebe-1 copie.jpg');"></div>
+                            <div class="ps-content">
+                                <div class="ps-heading">Box Douceur</div>
+                                <p class="ps-para">Koriba Boutique : visuel rose doux mettant en valeur le kit bébé et la commande.</p>
+                                <a href="contact.html" class="ps-btn">Commander</a>
+                            </div>
+                        </div>
+
+                        <div class="ps-card project-card" data-category="photoshop">
+                            <div class="ps-img" style="background-image: url('./ultime-Récupéré copie.jpg');"></div>
+                            <div class="ps-img" style="background-image: url('./ultime-Récupéré copie.jpg');"></div>
+                            <div class="ps-content">
+                                <div class="ps-heading">Bouquets Naissance</div>
+                                <p class="ps-para">Koriba Boutique : composition multi-visuels et colonne éditoriale dédiée aux cadeaux bébé.</p>
+                                <a href="contact.html" class="ps-btn">Commander</a>
+                            </div>
+                        </div>
+
+                        <div class="ps-card project-card" data-category="photoshop">
+                            <div class="ps-img" style="background-image: url('./sport copie.jpg');"></div>
+                            <div class="ps-img" style="background-image: url('./sport copie.jpg');"></div>
+                            <div class="ps-content">
+                                <div class="ps-heading">Body Transform</div>
+                                <p class="ps-para">Programme de remise en forme avec date, horaire, lieu à Marcory et contact.</p>
+                                <a href="contact.html" class="ps-btn">Commander</a>
+                            </div>
+                        </div>
+
+                        <div class="ps-card project-card" data-category="photoshop">
+                            <div class="ps-img" style="background-image: url('./Visuel Facebook .jpg');"></div>
+                            <div class="ps-img" style="background-image: url('./Visuel Facebook .jpg');"></div>
+                            <div class="ps-content">
+                                <div class="ps-heading">Business Money</div>
+                                <p class="ps-para">Visuel réseaux sociaux sur thème des finances, date, heure et lieu à Angré Cocody.</p>
+                                <a href="contact.html" class="ps-btn">Commander</a>
+                            </div>
+                        </div>
+
+                        <div class="ps-card project-card" data-category="photoshop">
+                            <div class="ps-img" style="background-image: url('./burger fin.jpg');"></div>
+                            <div class="ps-img" style="background-image: url('./burger fin.jpg');"></div>
+                            <div class="ps-content">
+                                <div class="ps-heading">Double Cheese Burger</div>
+                                <p class="ps-para">Affiche restauration avec détourage produit, promotion et appel à la commande.</p>
+                                <a href="contact.html" class="ps-btn">Commander</a>
+                            </div>
+                        </div>
+
+                        <div class="ps-card project-card" data-category="photoshop">
+                            <div class="ps-img" style="background-image: url('./Eglise-1 copie.jpg');"></div>
+                            <div class="ps-img" style="background-image: url('./Eglise-1 copie.jpg');"></div>
+                            <div class="ps-content">
+                                <div class="ps-heading">Soirée De Louange</div>
+                                <p class="ps-para">Affiche événementielle sur ambiance violette avec titre, date, lieu et téléphone.</p>
+                                <a href="contact.html" class="ps-btn">Commander</a>
+                            </div>
+                        </div>
+
+                        <div class="ps-card project-card" data-category="photoshop">
+                            <div class="ps-img" style="background-image: url('./pizza copie.jpg');"></div>
+                            <div class="ps-img" style="background-image: url('./pizza copie.jpg');"></div>
+                            <div class="ps-content">
+                                <div class="ps-heading">Pizza 100% Fraîche</div>
+                                <p class="ps-para">Visuel gourmand mêlant détourage des parts, accompagnements et bouton de commande.</p>
+                                <a href="contact.html" class="ps-btn">Commander</a>
+                            </div>
+                        </div>
+
+                        <div class="ps-card project-card" data-category="photoshop">
+                            <div class="ps-img" style="background-image: url('./etage-2 copie.jpg');"></div>
+                            <div class="ps-img" style="background-image: url('./etage-2 copie.jpg');"></div>
+                            <div class="ps-content">
+                                <div class="ps-heading">Excellence Construction</div>
+                                <p class="ps-para">Affiche BTP et génie civil mettant en avant la réalisation d'infrastructures durables.</p>
+                                <a href="contact.html" class="ps-btn">Commander</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<footer class="site-footer">
+    <div class="container footer-row">
+        <p>© 2026 Brou Tokou Serge Toussaint</p>
+        <div class="footer-links footer-socials">
+            <a href="https://www.linkedin.com/in/serge-brou-a3317b3a0?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://www.facebook.com/share/1CQAUEM5FN/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

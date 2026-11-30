@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Brou Tokou Serge Toussaint</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="brand">Brou T. <span>Serge</span></a>
+            <button class="menu-btn" id="menu-btn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="certificats.html">Certificats</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-head">
+            <div class="container">
+                <p class="tag-line">Échange & collaboration</p>
+                <h1>Contact</h1>
+                <p>Pour commander un visuel Photoshop, demander un site web, un montage vidéo ou échanger autour de la cybersécurité.</p>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="container contact-layout">
+                <div class="info-box">
+                    <h3>Brou Tokou Serge Toussaint</h3>
+                    <p>Étudiant en Licence 3 Réseaux & Télécommunications, orienté vers la cybersécurité (Analyste SOC / Pentester), le développement web (Django, SQL, HTML/CSS/JS) et le graphisme (Photoshop).</p>
+                    <p><i class="fas fa-location-dot"></i> Abidjan, Côte d'Ivoire</p>
+
+                    <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 18px;">
+                        <a href="https://wa.me/2250502176962?text=Bonjour%20Serge%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fab fa-whatsapp"></i> Discuter sur WhatsApp
+                        </a>
+                        <a href="mailto:sbrou132@exemple.com" class="btn">
+                            <i class="fas fa-envelope"></i> Envoyer un e-mail direct
+                        </a>
+                    </div>
+
+                    <div style="display: flex; gap: 12px; margin-top: 18px;">
+                        <a href="https://www.linkedin.com/in/serge-brou-a3317b3a0?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" class="btn">
+                            <i class="fab fa-linkedin"></i> LinkedIn
+                        </a>
+                        <a href="https://www.facebook.com/share/1CQAUEM5FN/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook" class="btn">
+                            <i class="fab fa-facebook"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+
+                <form id="contact-form" class="contact-form">
+                    <div>
+                        <label for="nom">Nom complet</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                    </div>
+                    <div>
+                        <label for="email">Adresse e-mail ou téléphone</label>
+                        <input type="text" id="email" name="contact" placeholder="exemple@domaine.com ou numéro" required>
+                    </div>
+<div>
+    <label for="sujet">Sujet</label>
+    <select id="sujet" name="sujet">
+        <option value="Graphisme / Vidéo">Photoshop / Montage vidéo (Commande d'affiche / visuel)</option>
+        <option value="Site web">Création de site web</option>
+        <option value="Robotique">Robotique / Arduino / Modélisation 3D</option>
+        <option value="Autre">Autre demande</option>
+    </select>
+</div>
+                    <div>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Précisez le visuel ou le projet souhaité, vos coordonnées ou vos questions..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    <p id="form-status" class="form-status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-row">
+            <p>© 2026 Brou Tokou Serge Toussaint</p>
+            <div class="footer-links footer-socials">
+                <a href="https://www.linkedin.com/in/serge-brou-a3317b3a0?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://www.facebook.com/share/1CQAUEM5FN/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
