@@ -1102,3 +1102,98 @@ a {
     color: #081b29;
     border-color: var(--accent);
 }
+
+/* --- MENU MOBILE & TABLETTE --- */
+@media (max-width: 900px) {
+    .nav-bar {
+        position: relative;
+    }
+
+    .menu-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--card, #071926);
+        border-bottom: 1px solid var(--border, rgba(255, 255, 255, 0.12));
+        flex-direction: column;
+        padding: 16px 20px;
+        gap: 12px;
+        z-index: 1500;
+    }
+
+    .nav-menu.is-open {
+        display: flex;
+    }
+}
+
+/* --- RENDU UNIFORME PORTABLE & TABLETTE --- */
+html,
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+@media (max-width: 900px) {
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .contact-layout,
+    .services-grid,
+    .skills-grid,
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .cert-row,
+    .cert-card {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+    }
+
+    .cert-media img,
+    .project-media img,
+    video {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .carousel-track,
+    .projects-carousel {
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .carousel-track > *,
+    .projects-carousel > * {
+        scroll-snap-align: start;
+        flex: 0 0 88%;
+        max-width: 88%;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-row {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .carousel-track > *,
+    .projects-carousel > * {
+        flex: 0 0 95%;
+        max-width: 95%;
+    }
+}
